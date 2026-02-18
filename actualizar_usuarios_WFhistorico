@@ -1,0 +1,24 @@
+---- 172.20.1.214 
+
+-- encriptar la contraseña
+select MD5('ciber123$');
+
+
+-- validar los registros
+SELECT *
+FROM usuarios 
+WHERE usuario IN ('EYFERNANDE', 'GGONZALEZE', 'MNCASTILLO', 'EGSANHUEZA', 'FCRUZA', 'HESCOBARA', 'PMENA', 'JLLOYOLAG')
+
+-- actualizar 
+UPDATE usuarios 
+SET clave = 'c0cad74b1f02332081e5f490ba049535'
+WHERE usuario IN (
+    'EYFERNANDE',
+    'GGONZALEZE',
+    'MNCASTILLO',
+    'EGSANHUEZA',
+    'FCRUZA',
+    'HESCOBARA',
+    'PMENA',
+    'JLLOYOLAG'
+);
